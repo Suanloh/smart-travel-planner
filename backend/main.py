@@ -1,0 +1,47 @@
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+@app.get("/")
+def home():
+    return {
+        "message": "Backend working"
+    }
+
+@app.get("/plan")
+def plan_trip():
+
+    return {
+        "location": "Penang",
+        "budget": {
+            "hotel": 200,
+            "food": 150,
+            "transport": 100,
+            "activities": 50
+        },
+        "hotels": [
+            "Eastern & Oriental Hotel",
+            "Bayview Hotel"
+        ],
+        "foods": [
+            "Char Kuey Teow",
+            "Asam Laksa"
+        ],
+        "itinerary": [
+            "Day 1: Georgetown Tour",
+            "Day 2: Penang Hill"
+        ],
+        "weather": {
+            "temperature": "31°C",
+            "condition": "Sunny"
+        }
+    }

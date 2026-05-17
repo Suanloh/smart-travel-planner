@@ -1,6 +1,12 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from agents.budget_agent import budget_agent
+from agents.hotel_agent import hotel_agent
+from agents.food_agent import food_agent
+from agents.itinerary_agent import itinerary_agent
+from agents.weather_agent import weather_agent
+
 app = FastAPI()
 
 app.add_middleware(
@@ -18,30 +24,20 @@ def home():
     }
 
 @app.get("/plan")
-def plan_trip():
+def plan_trip(location: str = "Penang"):
 
     return {
-        "location": "Penang",
-        "budget": {
-            "hotel": 200,
-            "food": 150,
-            "transport": 100,
-            "activities": 50
-        },
-        "hotels": [
-            "Eastern & Oriental Hotel",
-            "Bayview Hotel"
-        ],
-        "foods": [
-            "Char Kuey Teow",
-            "Asam Laksa"
-        ],
-        "itinerary": [
-            "Day 1: Georgetown Tour",
-            "Day 2: Penang Hill"
-        ],
-        "weather": {
-            "temperature": "31°C",
-            "condition": "Sunny"
-        }
+
+        "location": location,
+
+        "budget": budget_agent(3, 1500),
+
+        "hotels": hotel_agent(location),
+
+        "foods": food_agent(location),
+
+        "itinerary": itinerary_agent(location),
+
+        "weather": weather_agent(location)
+
     }

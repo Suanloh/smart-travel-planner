@@ -3,23 +3,20 @@ def itinerary_agent(location):
     itineraries = {
 
         "Penang": [
-            "Day 1: Georgetown Heritage Tour",
-            "Day 2: Penang Hill and Kek Lok Si",
-            "Day 3: Batu Ferringhi Beach"
+            "Day 1: Georgetown Tour",
+            "Day 2: Penang Hill"
         ],
 
         "Langkawi": [
-            "Day 1: Sky Bridge Adventure",
-            "Day 2: Island Hopping Tour",
-            "Day 3: Relax at Pantai Cenang"
+            "Day 1: Island Hopping",
+            "Day 2: Sky Bridge"
         ],
 
         "Kuala Lumpur": [
-            "Day 1: Petronas Twin Towers",
-            "Day 2: Batu Caves and Shopping",
-            "Day 3: KL Tower and Night Market"
+            "Day 1: KLCC and Bukit Bintang",
+            "Day 2: Batu Caves"
         ]
 
     }
 
-    return itineraries.get(location, ["No itinerary found"])
+    return itineraries.get(location, ["No itinerary available"])

@@ -4,20 +4,17 @@ def food_agent(location):
 
         "Penang": [
             "Char Kuey Teow",
-            "Asam Laksa",
-            "Nasi Kandar"
+            "Asam Laksa"
         ],
 
         "Langkawi": [
-            "Seafood",
-            "Laksa Kedah",
-            "Satay"
+            "Ikan Bakar",
+            "Seafood Noodles"
         ],
 
         "Kuala Lumpur": [
             "Nasi Lemak",
-            "Roti Canai",
-            "Bak Kut Teh"
+            "Satay"
         ]
 
     }

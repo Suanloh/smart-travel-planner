@@ -4,22 +4,19 @@ def hotel_agent(location):
 
         "Penang": [
             "Eastern & Oriental Hotel",
-            "Bayview Hotel",
-            "G Hotel"
+            "Bayview Hotel"
         ],
 
         "Langkawi": [
             "Berjaya Langkawi Resort",
-            "The Westin Langkawi",
-            "Aloft Langkawi"
+            "The Datai Langkawi"
         ],
 
         "Kuala Lumpur": [
-            "Traders Hotel",
-            "Mandarin Oriental",
-            "Hilton KL"
+            "Mandarin Oriental KL",
+            "Traders Hotel"
         ]
 
     }
 
-    return hotels.get(location, ["No hotels found"])
+    return hotels.get(location, ["No hotel recommendations"])

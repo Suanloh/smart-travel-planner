@@ -16,7 +16,7 @@ function App() {
       setLoading(true);
 
       const response = await fetch(
-        `http://127.0.0.1:8001/plan?location=${question}`
+        `http://127.0.0.1:8002/plan?location=${question}`
       );
 
       const data = await response.json();

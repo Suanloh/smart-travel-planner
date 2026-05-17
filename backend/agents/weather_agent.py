@@ -1,6 +1,6 @@
 def weather_agent(location):
 
-    weather = {
+    weather_data = {
 
         "Penang": {
             "temperature": "31°C",
@@ -9,22 +9,21 @@ def weather_agent(location):
         },
 
         "Langkawi": {
-            "temperature": "32°C",
-            "condition": "Partly Cloudy",
+            "temperature": "30°C",
+            "condition": "Cloudy",
             "humidity": "75%"
         },
 
         "Kuala Lumpur": {
-            "temperature": "30°C",
-            "condition": "Thunderstorms",
+            "temperature": "29°C",
+            "condition": "Rainy",
             "humidity": "80%"
         }
 
     }
 
-    return weather.get(location, {
-        "temperature": "Unknown",
+    return weather_data.get(location, {
+        "temperature": "N/A",
         "condition": "Unknown",
-        "humidity": "Unknown"
+        "humidity": "N/A"
     })
-    

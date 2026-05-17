@@ -2,7 +2,7 @@ import OpenAI from "openai";
 
 const client = new OpenAI({
   baseURL: "https://openrouter.ai/api/v1",
-  apiKey: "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",
+  apiKey: "YOUR_API_KEY",
   dangerouslyAllowBrowser: true,
 });
 
